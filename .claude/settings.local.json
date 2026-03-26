@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C /Users/jgodawa/Development/playground/react-19-zoom-integration log --oneline -20)"
+    ]
+  }
+}
